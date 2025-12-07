@@ -1,2 +1,2 @@
-﻿57156
+﻿52847
 C:/Users/Honza/Desktop/Godot/Godot_v4.6-dev4_mono_win64/Godot_v4.6-dev4_mono_win64/Godot_v4.6-dev4_mono_win64.exe

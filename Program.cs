@@ -1,7 +1,6 @@
 using Avalonia;
-using AvaloniaApplication;
-using HotAvalonia;
-using JLeb.Estragonia;
+using Avalonia.Controls;
+using HotAvaloniaTests;
 using System;
 
 namespace ConsoleApp
@@ -14,15 +13,16 @@ namespace ConsoleApp
         [STAThread]
         public static void Main(string[] args)
         {
-            //Godot will not use this as entry point
-            //Look at RootNode.cs
+            //This is entry point is only used when running outside Godot (Not Godot.exe launch profile)
 
+            //Godot will not use this as entry point
+            //Look at RootNode.cs/_Ready if you want entry point when running via godot
             AppBuilder
                 .Configure<App>()
-                .UsePlatformDetect()
-                .UseHotReload()
+                .UseWin32()
+                .UseSkia()
                 .LogToTrace()
-                .StartWithClassicDesktopLifetime(args);
+                .StartWithClassicDesktopLifetime([], ShutdownMode.OnMainWindowClose);
         }
 
         // Avalonia configuration, don't remove; also used by visual designer.

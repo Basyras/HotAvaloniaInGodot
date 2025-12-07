@@ -1,6 +1,14 @@
-[gd_scene load_steps=2 format=3 uid="uid://hstj11ykbh22"]
+[gd_scene load_steps=3 format=3 uid="uid://hstj11ykbh22"]
 
 [ext_resource type="Script" uid="uid://crcgqhta6eeiq" path="res://RootNode.cs" id="1_ulcgi"]
 
+[sub_resource type="BoxMesh" id="BoxMesh_ulcgi"]
+
 [node name="RootNode" type="Node3D" unique_id=1841956880]
 script = ExtResource("1_ulcgi")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=851431720]
+transform = Transform3D(0.6592541, -0.37647146, 0.65088665, 4.148698e-08, 0.8656325, 0.50068, -0.75192034, -0.33007532, 0.57067174, 1.4548254, 1.139387, 1.4977975)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1014947397]
+mesh = SubResource("BoxMesh_ulcgi")
