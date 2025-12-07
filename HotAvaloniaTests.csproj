@@ -1,0 +1,31 @@
+﻿<Project Sdk="Godot.NET.Sdk/4.6.0-dev.4">
+	<PropertyGroup>
+		<TargetFramework>net8.0</TargetFramework>
+		<OutputType>Exe</OutputType>
+		<EnableDynamicLoading>true</EnableDynamicLoading>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+		<GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+		<AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+		
+		<!--<HotAvalonia>true</HotAvalonia>
+		<HotAvaloniaRemote>false</HotAvaloniaRemote>
+		<HotAvaloniaIncludeExtensions>true</HotAvaloniaIncludeExtensions>
+		<HotAvaloniaAutoEnable>true</HotAvaloniaAutoEnable>
+		<HotAvaloniaRecompileResources>true</HotAvaloniaRecompileResources>
+		<HotAvaloniaGeneratePathResolver>false</HotAvaloniaGeneratePathResolver>-->
+		
+	</PropertyGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Avalonia.Desktop" Version="11.2.3" />
+		<PackageReference Include="JLeb.Estragonia" Version="1.3.1" />
+		<PackageReference Include="HotAvalonia" Version="3.0.1" />
+	</ItemGroup>
+
+	<ItemGroup>
+	  <Compile Update="Avalonia\MainContent.axaml.cs">
+	    <DependentUpon>MainContent.axaml</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+</Project>

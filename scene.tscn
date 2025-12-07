@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3 uid="uid://hstj11ykbh22"]
+
+[ext_resource type="Script" uid="uid://crcgqhta6eeiq" path="res://RootNode.cs" id="1_ulcgi"]
+
+[node name="RootNode" type="Node3D" unique_id=1841956880]
+script = ExtResource("1_ulcgi")

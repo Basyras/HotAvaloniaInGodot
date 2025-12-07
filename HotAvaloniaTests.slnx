@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="HotAvaloniaTests.csproj">
+    <BuildType Solution="Release|*" Project="ExportDebug" />
+  </Project>
+</Solution>
